@@ -1,0 +1,25 @@
+body {
+    font-family: arial;
+    background: #eee;
+}
+.game {
+    background: white;
+    border: 2px solid black;
+    width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    text-align: center;
+}
+.word {
+    font-size: 28px;
+    letter-spacing: 6px;
+    margin: 15px 0;
+}
+.letter {
+    width: 30px;
+    height: 30px;
+    margin: 2px;
+}
+.info {
+    margin: 10px;
+}

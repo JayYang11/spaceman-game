@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spaceman</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game">
+        <h1>SPACEMAN</h1>
+        <p>Guess the space themed word</p>
+        
+        <div id="gameStatus">Spaceman is safe</div>
+        
+        <div id="showWord" class="word"></div>
+        
+        <div class="info">
+            Wrong: <span id="wrongNum">0</span>/6 
+            | Letters: <span id="letterNum">0</span>
+        </div>
+        
+        <div id="letterButtons"></div>
+        
+        <div id="result"></div>
+        
+        <button id="newGame">Play Again</button>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

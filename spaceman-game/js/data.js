@@ -1,0 +1,1 @@
+var wordList = ["COMET", "SUPERNOVA", "SOLAR", "ROCKET", "PLANET", "EARTH", "ASTEROID"];
